@@ -1,5 +1,23 @@
 # King County Property Tax Appeal
 
+> ## ⚠️ Retired — this project was killed by its own screen (2026-08-10)
+>
+> A pre-registered 2,000-parcel screen measured the economics and they do not
+> work: **$22–24 of expected contingency fee per screened parcel** at the
+> incumbent's realized win rate for template packets, against a kill line of $40
+> stated *before* the run. Full evidence and method:
+> [`results/SCREEN-VERDICT.md`](results/SCREEN-VERDICT.md).
+>
+> The pipeline below still runs and the code is MIT-licensed, so it remains
+> usable for a **single property you own**. What it is not is a business, and
+> the comparison to contingency services below should be read as the premise
+> that was tested and failed — not as a live claim.
+>
+> **If you are actually appealing an assessment:** verify every deadline and
+> procedure directly with your county Board of Equalization and the WA
+> Department of Revenue. Deadlines in this repo may be stale, and a missed
+> deadline forfeits the appeal.
+
 Build a filing-ready property tax appeal packet for any King County, WA residential property — the same deliverable contingency services like Owlue and Ownwell charge 25% of first-year savings for.
 
 ## What it does
