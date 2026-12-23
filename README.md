@@ -83,6 +83,10 @@ Comp grid: 8 arm's-length sales, adjusted range $439K–$635K
 Strongest comps: 1.8% and 2.9% gross adjustment
 ```
 
+## Related resources
+
+- [Fight Your Property Assessment With AI](https://webofmike.com/wa-property-tax-appeal/) — a Washington homeowner's playbook for the process side of an appeal in any county: public records requests, oversight complaints and the board hearing. Complements the comp-based packet this repo builds. Third-party; not legal advice.
+
 ## Disclaimers
 
 - **Not legal or tax advice.** Decision-support and document preparation only.
